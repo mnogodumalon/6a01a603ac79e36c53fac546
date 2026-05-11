@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "ausgabenerfassung",
+      "app_id": "6a01a5ec54dd820c5da178ac",
+      "path": "/rest/apps/6a01a5ec54dd820c5da178ac/records",
+      "allowed_fields": [
+        "datum",
+        "kategorie",
+        "betrag",
+        "waehrung",
+        "zahlungsart",
+        "ort",
+        "notiz"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Ausgabenerfassung — Formular"
+    }
+  ]
+}

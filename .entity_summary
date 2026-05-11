@@ -1,0 +1,1 @@
+- Ausgabenerfassung (ausgabenerfassung): datum[date/date], kategorie[lookup/select], betrag[number], waehrung[lookup/select], zahlungsart[lookup/radio], ort[string/text], beleg[file], notiz[string/textarea]
